@@ -439,7 +439,9 @@ It allows users to:
 
 ### Dashboard Access
 
-in excel file as name Dashboard_Pinjol_Hitam_Mera.xslx
+📥 **[Download Dashboard_Pinjol_Hitam_Mera.xlsx](./Dashboard_Pinjol_Hitam_Mera.xlsx)**
+
+*Click the link above to download the Excel dashboard.*
 
 ---
 
