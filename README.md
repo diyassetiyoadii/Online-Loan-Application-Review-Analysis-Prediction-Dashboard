@@ -439,7 +439,7 @@ It allows users to:
 
 ### Dashboard Access
 
-📥 **[Download Dashboard_Pinjol_Hitam_Mera.xlsx](./Dashboard_Pinjol_Hitam_Mera.xlsx)**
+📥 **[Download Dashboard_Pinjol_Hitam_Merah.xlsx](https://github.com/diyassetiyoadii/Online-Loan-Application-Review-Analysis-Prediction-Dashboard/raw/refs/heads/main/Dashboard_Pinjol_Hitam_Merah.xlsx)**
 
 *Click the link above to download the Excel dashboard.*
 
