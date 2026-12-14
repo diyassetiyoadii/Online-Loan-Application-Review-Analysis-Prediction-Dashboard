@@ -439,9 +439,7 @@ It allows users to:
 
 ### Dashboard Access
 
-**[Access Online Loan Application Review Analysis & Prediction Dashboard](#)**
-
-*Replace the placeholder link above with the actual deployed dashboard URL.*
+in excel file as name Dashboard_Pinjol_Hitam_Mera.xslx
 
 ---
 
@@ -449,7 +447,6 @@ It allows users to:
 
 **Amanda Diyas Setiyoadi**
 
-Information Systems Graduate
 
 Interested in Data Analytics, Data Visualization, Predictive Analytics, and Dashboard Development.
 
